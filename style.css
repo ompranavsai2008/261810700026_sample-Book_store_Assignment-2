@@ -1,0 +1,146 @@
+body {
+    background-color: beige;
+    color: #29251f;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 1.5;
+    margin: 0;
+    padding: 0 5%;
+}
+
+#site-header {
+    background-color: rgb(67, 91, 75);
+    color: white;
+    text-align: center;
+    padding: 28px 20px;
+    margin: 0 -5% 28px;
+}
+
+#site-header h1 {
+    font-size: 3rem;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+#site-header p {
+    margin: 4px 0 0;
+}
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+section {
+    margin: 28px 0;
+}
+
+h2 {
+    text-align: right;
+    text-decoration-line: underline;
+    text-decoration-style: dotted;
+    text-underline-offset: 7px;
+    color: #435b4b;
+}
+
+.book-card {
+    box-sizing: border-box;
+    display: inline-block;
+    vertical-align: top;
+    width: 30%;
+    min-height: 190px;
+    border: 3px dashed #8b6f47;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 10px 1%;
+    background-color: #fffdf6;
+}
+
+.book-card h3 {
+    color: #435b4b;
+    margin-top: 0;
+}
+
+.book-card h3 i {
+    margin-right: 6px;
+}
+
+.price {
+    color: hsl(14, 70%, 38%);
+    font-size: 1.15em;
+}
+
+#contact ul {
+    list-style-type: square;
+    padding-left: 28px;
+}
+
+#contact li {
+    margin-bottom: 10px;
+}
+
+#contact li i {
+    width: 22px;
+    color: #435b4b;
+}
+
+button {
+    padding: 0.7em 1.2em;
+    margin: 6px 10px 6px 0;
+    border: 2px solid #435b4b;
+    border-radius: 8px;
+    background-color: #435b4b;
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+button:hover {
+    background-color: beige;
+    color: #435b4b;
+}
+
+footer {
+    text-align: center;
+    background-color: #e8dfc9;
+    padding: 14px;
+    margin: 35px -5% 0;
+}
+
+/* Responsive layout for smaller screens */
+@media (max-width: 760px) {
+    .book-card {
+        width: 46%;
+    }
+}
+
+@media (max-width: 520px) {
+    body {
+        padding: 0 4%;
+    }
+
+    #site-header h1 {
+        font-size: 2.3rem;
+    }
+
+    .book-card {
+        display: block;
+        width: 100%;
+        margin: 12px 0;
+    }
+}
+
+/* Task 6: Font Awesome icons */
+.book-card h3 .fa-book {
+    color: #a36b35;
+    margin-right: 8px;
+}
+
+#contact li .fa-solid {
+    color: #435b4b;
+    margin-right: 8px;
+    width: 18px;
+    text-align: center;
+}

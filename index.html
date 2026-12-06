@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PageNest | Sample Bookstore Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        footer {
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <header id="site-header">
+        <h1>PageNest</h1>
+        <p>Your imaginary corner for good books.</p>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About the Store</h2>
+            <p>
+                <strong>Free delivery on your 1<sup>st</sup> order!</strong>
+                A good book is <em>always</em> a good friend.
+                <i>Pustak hi sachcha mitra hai.</i>
+            </p>
+            <p><em>This is a practice page and <strong>does not sell real books</strong>.</em></p>
+        </section>
+
+        <section id="featured-books">
+            <h2>Featured Books</h2>
+
+            <div class="book-card">
+                <h3><i class="fa-solid fa-book"></i> The Little Coder</h3>
+                <p>A friendly introduction to the world of coding.</p>
+                <p class="price"><b>₹ 199</b></p>
+            </div>
+
+            <div class="book-card">
+                <h3><i class="fa-solid fa-book"></i> Chemistry Made Easy</h3>
+                <p>Understand compounds such as H<sub>2</sub>SO<sub>4</sub> with ease.</p>
+                <p class="price"><b>₹ 249</b></p>
+            </div>
+
+            <div class="book-card">
+                <h3 style="color: #8b4513; text-decoration: underline;">
+                    <i class="fa-solid fa-book"></i> Maths Magic
+                </h3>
+                <p>Explore expressions like x<sup>3</sup> + y<sup>3</sup>.</p>
+                <p class="price"><b>₹ 179</b></p>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <ul>
+                <li><i class="fa-solid fa-envelope"></i> books@example.com</li>
+                <li><i class="fa-solid fa-phone"></i> 00000 00000</li>
+                <li><i class="fa-solid fa-location-dot"></i> Shop No. 0</li>
+            </ul>
+        </section>
+
+        <section class="actions" aria-label="Bookstore actions">
+            <button type="button" onclick="document.getElementById('featured-books').scrollIntoView({behavior: 'smooth'})">Browse Books</button>
+            <button type="button" onclick="alert('This is a sample offers button for the PageNest practice page.')">View Offers</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>© PageNest — practice page by om pranav.</p>
+    </footer>
+
+</body>
+</html>
